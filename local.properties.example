@@ -1,0 +1,11 @@
+# Copy the entries below into your local.properties (gitignored).
+# Android Studio auto-populates sdk.dir.
+
+# LocationIQ Free API Key (5,000 req/day, no credit card): https://locationiq.com/
+LOCATIONIQ_API_KEY=your_locationiq_api_key_here
+
+# Cloudflare Worker URL for FCM HTTP v1 background push notifications (no credit card)
+PUSH_WORKER_URL=https://cabshare-push.your-subdomain.workers.dev
+
+# Web Client ID from Firebase Console -> Authentication -> Sign-in method -> Google -> Web SDK configuration
+GOOGLE_WEB_CLIENT_ID=your_web_client_id.apps.googleusercontent.com

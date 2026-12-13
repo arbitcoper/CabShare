@@ -1,0 +1,7 @@
+name = "cabshare-push-worker"
+main = "src/index.ts"
+compatibility_date = "2025-02-01"
+
+[triggers]
+# Weekly cleanup check (zero-cost cron on Cloudflare Workers Free tier)
+crons = ["0 3 * * 0"]

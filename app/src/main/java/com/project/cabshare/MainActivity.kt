@@ -13,7 +13,9 @@ import androidx.compose.ui.unit.dp
 import androidx.navigation.compose.rememberNavController
 import com.project.cabshare.ui.navigation.AppNavHost
 import com.project.cabshare.ui.theme.CabShareTheme
+import dagger.hilt.android.AndroidEntryPoint
 
+@AndroidEntryPoint
 class MainActivity : ComponentActivity() {
     private val TAG = "MainActivity"
     

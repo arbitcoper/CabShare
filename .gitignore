@@ -15,12 +15,15 @@
 local.properties
 
 # Local credentials (Firebase Admin credentials must never be committed)
+app/google-services.json
+keystore.properties
 **/*firebase-adminsdk*.json
 **/*service-account*.json
 **/*serviceAccount*.json
 **/service_account*.json
 *.jks
 *.keystore
+*.pem
 .env
 .env.*
 !.env.example
@@ -28,6 +31,9 @@ local.properties
 # Generated files and local backups
 node_modules/
 functions/lib/
+cloudflare-worker/node_modules/
+cloudflare-worker/.dev.vars
+.wrangler/
 *.log
 .gradle.zip
 *.local

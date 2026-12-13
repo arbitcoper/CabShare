@@ -1,0 +1,24 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "rideParticipants": {
+      "$rideId": {
+        "$uid": {
+          ".read": "auth != null && auth.uid == $uid",
+          ".write": "auth != null && auth.uid == $uid"
+        }
+      }
+    },
+    "rideChats": {
+      "$rideId": {
+        "messages": {
+          ".read": "auth != null && root.child('rideParticipants').child($rideId).child(auth.uid).val() === true",
+          "$messageId": {
+            ".write": "auth != null && root.child('rideParticipants').child($rideId).child(auth.uid).val() === true && (!data.exists() && newData.child('senderUid').val() === auth.uid)"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,45 +1,36 @@
 {
   "indexes": [
     {
-      "collectionGroup": "chats",
+      "collectionGroup": "rides",
       "queryScope": "COLLECTION",
       "fields": [
-        {
-          "fieldPath": "rideId",
-          "order": "ASCENDING"
-        },
-        {
-          "fieldPath": "timestamp",
-          "order": "ASCENDING"
-        }
+        { "fieldPath": "participantUids", "arrayConfig": "CONTAINS" },
+        { "fieldPath": "dateTime", "order": "DESCENDING" }
       ]
     },
     {
-      "collectionGroup": "chats",
+      "collectionGroup": "rides",
       "queryScope": "COLLECTION",
       "fields": [
-        {
-          "fieldPath": "rideId",
-          "order": "ASCENDING"
-        },
-        {
-          "fieldPath": "timestamp",
-          "order": "DESCENDING"
-        }
+        { "fieldPath": "roomVisibility", "order": "ASCENDING" },
+        { "fieldPath": "originGeohash5", "order": "ASCENDING" },
+        { "fieldPath": "dateTime", "order": "ASCENDING" }
       ]
     },
     {
-      "collectionGroup": "notifications",
+      "collectionGroup": "rides",
       "queryScope": "COLLECTION",
       "fields": [
-        {
-          "fieldPath": "userId",
-          "order": "ASCENDING"
-        },
-        {
-          "fieldPath": "timestamp",
-          "order": "DESCENDING"
-        }
+        { "fieldPath": "roomId", "order": "ASCENDING" },
+        { "fieldPath": "dateTime", "order": "ASCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "rooms",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "visibility", "order": "ASCENDING" },
+        { "fieldPath": "geohash5", "order": "ASCENDING" }
       ]
     }
   ],
